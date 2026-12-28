@@ -8,7 +8,7 @@ export function ContactStats() {
     <StaggerChildren className="grid grid-cols-2 gap-12 md:gap-20">
       <motion.div variants={staggerItemVariants}>
         <span className="font-display-lg text-5xl md:text-6xl text-primary block mb-2 select-none">
-          15+
+          20+
         </span>
         <span className="font-label-caps text-[9px] tracking-wider text-on-surface-variant/80 uppercase">
           YEARS OF PRECISION
@@ -16,7 +16,7 @@ export function ContactStats() {
       </motion.div>
       <motion.div variants={staggerItemVariants}>
         <span className="font-display-lg text-5xl md:text-6xl text-primary block mb-2 select-none">
-          200+
+          100+
         </span>
         <span className="font-label-caps text-[9px] tracking-wider text-on-surface-variant/80 uppercase">
           PROJECTS COMPLETED

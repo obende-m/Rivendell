@@ -191,7 +191,7 @@ export function Footer() {
           <p className="font-body-md text-[10px] tracking-widest text-on-surface-variant uppercase">
             Built by{" "}
             <a href="#" className="text-primary hover:underline transition-all duration-300">
-              RUNA Labs
+              Mamipay Digital Services Ltd
             </a>
           </p>
           <div className="flex space-x-8">
